@@ -1,0 +1,29 @@
+{
+  "name": "abs-fashion-backend",
+  "version": "1.0.0",
+  "description": "this is e-commerce backend",
+  "main": "index.js",
+  "scripts": {
+  "start": "node src/server.js",
+  "dev": "nodemon src/server.js"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mdjahidulislam00/abs-fashion-backend.git"
+  },
+  "author": "Abu Bakkar",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mdjahidulislam00/abs-fashion-backend/issues"
+  },
+  "homepage": "https://github.com/mdjahidulislam00/abs-fashion-backend#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "morgan": "^1.10.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
